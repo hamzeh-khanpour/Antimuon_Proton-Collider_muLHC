@@ -86,8 +86,8 @@ def plot_energy(eid, points, totals, out):
         ax.set_xlabel(r'$\kappa_3=\lambda_3/\lambda_3^{\rm SM}$')
         ax.set_ylabel(r'$\sigma_{hh}$ [fb]')
         ax.grid(axis='y', color='#DCE1E6', lw=.7)
-    axes[0].set_title('Full scan', loc='left')
-    axes[1].set_title('Near the SM', loc='left')
+    axes[0].set_title('Full Coupling Range', loc='left')
+    axes[1].set_title('SM-Region Zoom', loc='left')
     axes[0].legend(fontsize=8, frameon=True, loc='best')
     for ext in ('pdf', 'png'):
         fig.savefig(out/f'kappa3_scan_{eid}.{ext}', dpi=300)

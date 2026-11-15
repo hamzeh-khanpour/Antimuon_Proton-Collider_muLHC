@@ -17,9 +17,9 @@ from scan_results import sum_channels
 
 
 CHANNEL_LABELS = {'CC_HH': 'CC', 'NC_HH': 'NC', 'total': 'CC + NC'}
-LOWER = ((-1.35, 'CMS'), (-1.2, 'ATLAS'), (-0.71, 'ATLAS+CMS'), (-0.5, 'nearby'))
-UPPER = ((5.8, 'nearby'), (6.1, 'ATLAS+CMS'), (6.37, 'CMS'), (7.2, 'ATLAS'))
-BOUND_COLORS = {'CMS': '#ac3a28', 'ATLAS': '#1251a0', 'ATLAS+CMS': '#197350', 'nearby': '#77628c'}
+LOWER = ((-1.35, 'CMS'), (-1.2, 'ATLAS'), (-0.71, 'ATLAS+CMS'), (-0.5, 'benchmark'))
+UPPER = ((5.8, 'benchmark'), (6.1, 'ATLAS+CMS'), (6.37, 'CMS'), (7.2, 'ATLAS'))
+BOUND_COLORS = {'CMS': '#ac3a28', 'ATLAS': '#1251a0', 'ATLAS+CMS': '#197350', 'benchmark': '#77628c'}
 
 
 def design(kappa, pol_percent):
@@ -89,7 +89,7 @@ def caption(energy):
 def surfaces(eid, energy, rows, fits, out):
     k, p = np.meshgrid(np.linspace(-10,10,101), np.linspace(0,100,51))
     fig = plt.figure(figsize=(14.4,4.8), layout='constrained')
-    fig.suptitle(caption(energy)+'\nMarkers: MC grid   •   Surfaces: fits', fontsize=13)
+    fig.suptitle(caption(energy)+'', fontsize=13)
     for i, channel in enumerate((*CHANNEL_IDS,'total'),1):
         ax = fig.add_subplot(1,3,i, projection='3d')
         z = predict(fits[channel], k, p)
@@ -112,10 +112,10 @@ def contours(eid, energy, fit, out):
     fig, axes = plt.subplots(1,2, figsize=(10.8,4.6), layout='constrained')
     fig.suptitle(caption(energy)+'\nCC + NC', fontsize=13)
     lo, hi = EXPERIMENTAL_INTERVALS['ATLAS+CMS']
-    for ax, limits, label in zip(axes, ((-10,10),(-1.5,3.0)), ('Full grid','Near the SM')):
+    for ax, limits, label in zip(axes, ((-10,10),(-1.5,3.0)), ('Full Coupling Range','SM-Region Zoom')):
         k,p=np.meshgrid(np.linspace(*limits,181),np.linspace(0,100,101))
         z=predict(fit,k,p)
-        if label=='Full grid' and z.min()>0:
+        if label=='Full Coupling Range' and z.min()>0:
             m=ax.contourf(k,p,z,levels=np.geomspace(z.min(),z.max(),22),
                           norm=LogNorm(), cmap='viridis')
             bar=fig.colorbar(m, ax=ax, ticks=np.geomspace(z.min(),z.max(),6), format='%.2g')
@@ -128,7 +128,7 @@ def contours(eid, energy, fit, out):
         for x in (lo,hi):
             if limits[0] <= x <= limits[1]:
                 ax.axvline(x,color='#f8c566',ls='--',lw=1.3,
-                           label='ATLAS+CMS 95% CL edges' if x==lo else None)
+                           label='ATLAS+CMS 95% CL' if x==lo else None)
         ax.set(xlabel=r'$\kappa_3$',ylabel=r'$P_{\mu^+}$ [%]', title=label, xlim=limits,
                ylim=(0,100),yticks=POLARIZATIONS)
     axes[0].legend(loc='lower left',fontsize=8)
@@ -137,7 +137,7 @@ def contours(eid, energy, fit, out):
 
 def boundary_plots(eid, energy, fits, out):
     fig, axes=plt.subplots(1,2,figsize=(10.8,4.4),layout='constrained')
-    fig.suptitle(caption(energy)+'\nFitted CC + NC rates near the observed 95% CL bounds',fontsize=13)
+    fig.suptitle(caption(energy)+'',fontsize=13)
     pol=np.linspace(0,100,101)
     for ax, pts, label in zip(axes,(LOWER,UPPER),('Lower bounds','Upper bounds')):
         for k,source in pts:

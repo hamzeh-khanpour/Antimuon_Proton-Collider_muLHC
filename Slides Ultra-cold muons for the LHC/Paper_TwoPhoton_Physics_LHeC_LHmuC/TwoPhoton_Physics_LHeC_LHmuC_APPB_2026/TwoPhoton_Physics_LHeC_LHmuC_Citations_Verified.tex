@@ -41,6 +41,10 @@
 \usepackage{feynmp-auto}
 \usepackage{xcolor}
 
+\usepackage{comment}
+
+\usepackage{float}
+
 
 \renewcommand{\refname}{References}
 
@@ -122,11 +126,12 @@ proposes $1$ and $2\TeV$ muon beams, corresponding to
 $\sqrt{s_{\mu p}}\simeq5.3$ and $7.5\TeV$, with projected average
 luminosity close to $10^{34}\,\mathrm{cm}^{-2}\mathrm{s}^{-1}$.  
 
-
+\begin{comment}
 In this work, we consider three LH$\mu$C configurations
 at $\sqrt{s_{\mu p}}\simeq 3.7$, $5.3$, and $7.5\TeV$
 and investigate their two-photon physics potential
-in comparison with the LHeC. We examine EPA~\cite{Budnev1975,Drees1989} and the energy dependence of
+in comparison with the LHeC. We examine EPA~\cite{Budnev1975,Drees1989} 
+and the energy dependence of
 the photon-photon luminosity spectrum, emphasizing the
 enhanced high-invariant-mass reach of the LH$\mu$C and
 its implications for precision electroweak measurements
@@ -144,6 +149,34 @@ BSM states, further extend the physics opportunities,
 particularly in the high-energy region where the harder
 photon-photon luminosity spectrum of the LH$\mu$C
 offers significant advantages over the LHeC.
+\end{comment}
+
+
+In this work, we examine the two-photon physics potential
+of the LH$\mu$C at $\sqrt{s_{\mu p}}\simeq3.7$, $5.3$,
+and $7.5\TeV$ in comparison with the LHeC.
+Within the equivalent-photon approximation
+(EPA)~\cite{Budnev1975,Drees1989}, we investigate the
+interplay between photon emission and hard-scattering
+dynamics, emphasizing the competition between the larger
+muon mass and the increased collision energy.
+Numerical comparisons of photon luminosities and production
+rates are presented for the LHeC and the $3.7$ and
+$5.3\TeV$ LH$\mu$C configurations, while the $7.5\TeV$
+option is considered in the context of future physics reach.
+
+Particular attention is devoted to two complementary
+processes: $\gamma\gamma\to\tau^+\tau^-$, which probes
+anomalous electromagnetic dipole interactions, and
+$\gamma\gamma\to W^+W^-$, which probes the electroweak
+quartic gauge sector. Their different production thresholds
+and hard-subprocess dynamics provide a framework for
+assessing the physics potential of the LH$\mu$C.
+Representative Standard Model (SM) Feynman diagrams
+are shown in Fig.~\ref{fig:topologies}.
+Additional charged and neutral final states broaden
+the programme of electroweak measurements and searches
+for physics beyond the Standard Model (BSM).
 
 
 
@@ -263,6 +296,8 @@ For an elastic proton, an often used representation is
 \end{equation}
 %--------------------------------------
 
+
+\begin{comment}
 where $F_E=(4m_p^2G_E^2+Q^2G_M^2)/(4m_p^2+Q^2)$ and $F_M=G_M^2$ involve the Sachs 
 electromagnetic form factors~\cite{Drees1989}. Here $Q^2=-q^2>0$ denotes the photon 
 virtuality, and the integration bounds must be matched to the tagging or acceptance cuts. 
@@ -272,6 +307,33 @@ functions $F_2(x,Q^2)$ and $F_L(x,Q^2)$~\cite{Abramowicz:1997ms}.
 The same structure functions also enter the inclusive photon PDF~\cite{Manohar2017}. 
 With $M_N$ the 
 dissociation mass, $x=Q_p^2/(M_N^2-m_p^2+Q_p^2)$, so that
+\end{comment}
+
+
+where $F_E=(4m_p^2G_E^2+Q^2G_M^2)/(4m_p^2+Q^2)$
+and $F_M=G_M^2$ are expressed in terms of the Sachs
+electromagnetic form factors~\cite{Drees1989}.
+Here $Q^2=-q^2>0$ denotes the photon virtuality,
+with the elastic proton minimum virtuality given by
+$Q_{\min,p}^2\simeq m_p^2y^2/(1-y)$.
+The integration bounds depend on the imposed
+kinematic and acceptance selections. 
+
+For proton-dissociative emission, the photon spectrum
+can be expressed through the electromagnetic structure
+functions $F_2(x,Q_p^2)$ and $F_L(x,Q_p^2)$
+~\cite{HarlandLangSF2019,Manohar2017}.
+The ALLM97 parametrization~\cite{Abramowicz:1997ms}
+provides a phenomenological description of $F_2$,
+while the longitudinal structure function requires
+a separate prescription.
+These structure functions also enter the inclusive
+photon PDF~\cite{Manohar2017}.
+For a proton-dissociative system of mass $M_N$,
+the Bjorken variable is
+$x=Q_p^2/(M_N^2-m_p^2+Q_p^2)$, so that 
+
+
 
 %--------------------------------------
 \begin{equation}
@@ -303,6 +365,9 @@ definitions and acceptance requirements~\cite{Manohar2017}.
 \subsection{Validity of the approximation}\label{sec:Validity_EPA}
 %===========================================================
 
+
+
+\begin{comment}
 For $Q_\ell^2,Q_p^2\ll W_{\gamma\gamma}^2$, transverse quasi-real
 photons dominate, and Eqs.~(\ref{eq:epa})-(\ref{eq:lum}) provide
 a well-motivated factorized description of photon-induced
@@ -340,6 +405,49 @@ characterizes the proton-dissociative hadronic system, while
 $m_p$ denotes the proton mass. The elastic expression explicitly
 retains the lepton-side virtuality correction, whereas the
 proton-dissociative expression also depends on $Q_p^2$ and $M_N$.
+\end{comment}
+
+
+For $Q_\ell^2,Q_p^2\ll W_{\gamma\gamma}^2$, transverse quasi-real
+photons dominate, and Eqs.~(\ref{eq:epa})--(\ref{eq:lum}) provide
+a factorized description of photon-induced lepton-proton
+interactions. The exact diphoton invariant mass satisfies
+$W_{\gamma\gamma}^2=(q_\ell+q_p)^2
+=-Q_\ell^2-Q_p^2+2q_\ell\cdot q_p$.
+The collinear relation
+$W_{\gamma\gamma}^2\simeq y_\ell y_p s_{\ell p}$
+neglects corrections associated with photon virtualities,
+transverse momenta, and proton recoil.
+Reduced kinematic expressions retaining selected virtuality
+and proton-dissociation corrections are
+
+%--------------------------------------
+\begin{equation}
+\begin{aligned}
+W_{\gamma\gamma,\mathrm{el}}^2
+&\simeq -Q_\ell^2+y_\ell y_p s_{\ell p},
+\\[3pt]
+W_{\gamma\gamma,\mathrm{inel}}^2
+&\simeq -Q_\ell^2-Q_p^2+y_\ell y_p s_{\ell p}
+\\
+&\quad
++\frac{Q_\ell^2}{s_{\ell p}}
+\left(Q_p^2+M_N^2-m_p^2\right).
+\end{aligned}
+\label{eq:W_corrected}
+\end{equation}
+%--------------------------------------
+
+Here $Q_\ell^2$ and $Q_p^2$ denote the lepton- and proton-side
+photon virtualities, respectively, while $M_N$ is the mass
+of the proton-dissociative system.
+These expressions neglect the transverse-momentum correlation
+between the emitted photons. The elastic prescription
+additionally neglects the explicit proton-side virtuality
+corrections, whereas the dissociative expression retains
+selected contributions involving $Q_p^2$ and $M_N$.
+Both expressions recover the collinear EPA relation when
+the corresponding kinematic corrections are neglected.
 
 Larger photon virtualities can modify the $\gamma^*\gamma^*$
 matrix elements, accessible phase space, and contributions from
@@ -386,16 +494,13 @@ and normalization of the photon-photon luminosity
 spectrum also depend on the photon fluxes and the
 imposed kinematic selections.
 
-
-
 %--------------------------------------------------------------
 % Table 1: LHeC and LHmuC benchmark configurations
 %--------------------------------------------------------------
-%--------------------------------------
-\begin{table}[t]
+\begin{table}[H]
 \centering
 \small
-\caption{\small  
+\caption{\small
 Representative LHeC and LH$\mu$C benchmark configurations,
 assuming a $7\TeV$ proton beam~\cite{Ahmadova:2025vzd,Piotrzkowski2026,Andre:2025iar}.}
 \label{tab:machines}
@@ -407,15 +512,15 @@ Configuration
 & $E_\ell$ [GeV]
 & $\sqrt{s_{\ell p}}$ [TeV] \\
 \midrule
-LHeC ($e^-p$) & 20   & 0.75 \\
-LHeC ($e^-p$) & 50   & 1.18 \\
-LH$\mu$C (option 1)  & 500  & 3.74 \\
-LH$\mu$C (baseline)  & 1000 & 5.29 \\
-LH$\mu$C (option 2)  & 2000 & 7.48 \\
+LHeC ($e^-p$)       & 20   & 0.75 \\
+LHeC ($e^-p$)       & 50   & 1.18 \\
+LH$\mu$C (option 1) & 500  & 3.74 \\
+LH$\mu$C (baseline) & 1000 & 5.29 \\
+LH$\mu$C (option 2) & 2000 & 7.48 \\
 \bottomrule
 \end{tabular}
 \end{table}
-%--------------------------------------
+%--------------------------------------------------------------
 
 As illustrated in Fig.~\ref{fig:sgg}, the elastic
 photon-photon luminosity spectrum decreases rapidly
@@ -438,6 +543,9 @@ photon momentum fractions.
 %must not be used as an experimentally validated luminosity forecast.
 
 
+
+
+
 %--------------------------------------------------------------
 % Figure: Elastic photon-photon luminosity at LHeC and LHmuC
 %--------------------------------------------------------------
@@ -445,17 +553,15 @@ photon momentum fractions.
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.50\linewidth]{figures/syy.png}
-\caption{ \small  
-Elastic photon-photon luminosity spectrum
-$S_{\gamma\gamma}(W)$ as a function of the
-two-photon invariant mass $W$ at the LHeC
-($E_e=50~\mathrm{GeV}$) and LH$\mu$C
-($E_\mu=500$ and $1000~\mathrm{GeV}$),
-assuming a $7~\mathrm{TeV}$ proton beam.
-The higher-energy muon-proton configurations
-provide an enhanced photon-photon luminosity
-in the large-$W$ region, extending the
-kinematic reach for heavy final states.}
+\caption{\small
+Elastic photon-photon luminosity spectra
+$S_{\gamma\gamma}(W)$ at the LHeC ($E_e=50\GeV$)
+and LH$\mu$C ($E_\mu=500$ and $1000\GeV$),
+assuming a common $7\TeV$ proton beam.
+The nominal photon-virtuality bounds indicated
+in the figure are $Q_\ell^2,Q_p^2<M_Z^2$.
+The LH$\mu$C configurations exhibit enhanced
+photon luminosities in the high-$W$ region.}
 \label{fig:sgg}
 \end{figure}
 
@@ -478,16 +584,14 @@ observed this process in $pp$ collisions~\cite{CMS2024} and reported
 a more precise PbPb cross-section measurement~\cite{CMSTauUPC2026}.
 
 
-
-
 %===========================================================
 % Table 2: Elastic photon-induced production cross sections
 %===========================================================
 
 %--------------------------------------
-\begin{table}[t]
+\begin{table}[H]
 \centering
-\caption{ \small  
+\caption{\small
 Elastic photon-induced production cross sections for
 $\tau^+\tau^-$ and $W^+W^-$ pairs at the LHeC and
 LH$\mu$C benchmark configurations.
@@ -714,6 +818,7 @@ interaction. Gauge invariance relates these contributions
 and ensures the cancellation of unphysical high-energy
 growth. The subprocess has a production threshold at
 $W_{\gamma\gamma}=2m_W\simeq160\,\mathrm{GeV}$.
+\begin{comment}
 At high energies, its unpolarized total cross section
 approaches a nonzero constant, in contrast to the stronger
 suppression characteristic of charged fermion and scalar
@@ -721,7 +826,6 @@ pair production~\cite{ForthommeICHEP2024}.
 Photon-induced $W^+W^-$ production has been observed in $pp$
 collisions by ATLAS and CMS~\cite{ATLASWW2021,CMSWW2026},
 following earlier CMS evidence~\cite{CMSWW2016}.
-
 The elastic photon-induced cross sections summarized
 in Table~\ref{tab:rates} demonstrate the enhanced
 $W^+W^-$ production potential of the LH$\mu$C.
@@ -733,6 +837,31 @@ $\sqrt{s_{\mu p}}\simeq3.7$ and $5.3\TeV$,
 respectively. These correspond to enhancements
 of approximately $4.5$ and $7.0$ relative to
 the LHeC benchmark.
+\end{comment}
+
+For real photons and fully inclusive angular integration,
+the unpolarized elementary cross section approaches
+the high-energy limit
+$\hat{\sigma}_{\gamma\gamma\to W^+W^-}
+\to8\pi\alpha^2/m_W^2$, in contrast to the
+high-energy suppression of charged fermion-pair
+production~\cite{ForthommeICHEP2024}.
+This behaviour is associated with forward and backward
+charged-vector exchange.
+Photon-induced $W^+W^-$ production has been observed in $pp$
+collisions by ATLAS and CMS~\cite{ATLASWW2021,CMSWW2026},
+following earlier CMS evidence~\cite{CMSWW2016}.
+
+The integrated elastic cross sections in
+Table~\ref{tab:rates} increase from $0.037\pb$
+at the LHeC to $0.166\pb$ and $0.258\pb$
+at the $3.7$ and $5.3\TeV$ LH$\mu$C configurations,
+respectively. The enhancement factors of approximately
+$4.5$ and $7.0$ are substantially larger than those
+for tau-pair production, consistent with the higher
+$W$-pair production threshold and the distinct
+high-energy behaviour of the elementary subprocesses.
+
 
 For illustration, assuming a common integrated
 luminosity of $250\fb^{-1}$, the corresponding

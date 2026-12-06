@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.5.26)  6 DEC 2026 15:43
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.5.26)  6 DEC 2026 16:57
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -615,135 +615,135 @@ enc}{c:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc}]
 <figures/ggtautau.png, id=107, 491.58656pt x 338.76563pt>
 File: figures/ggtautau.png Graphic file (type png)
 <use figures/ggtautau.png>
-Package pdftex.def Info: figures/ggtautau.png  used on input line 192.
+Package pdftex.def Info: figures/ggtautau.png  used on input line 191.
 (pdftex.def)             Requested size: 165.02345pt x 113.72108pt.
 <figures/ggWW.png, id=109, 521.69907pt x 345.54094pt>
 File: figures/ggWW.png Graphic file (type png)
 <use figures/ggWW.png>
-Package pdftex.def Info: figures/ggWW.png  used on input line 199.
+Package pdftex.def Info: figures/ggWW.png  used on input line 198.
 (pdftex.def)             Requested size: 165.02345pt x 109.2994pt.
  [2
 pdfTeX warning (ext4): destination with the same identifier (name{figure.1}) ha
 s been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.277 \begin{equation}
+l.276 \begin{equation}
                       {c:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-mathex.
 enc} <./figures/ggtautau.png> <./figures/ggWW.png>]
 Excluding 'comment' comment. Excluding 'comment' comment. [3]
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <14.4> on input line 473.
+(Font)              <14.4> on input line 471.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 473.
+(hyperref)                removing `math shift' on input line 471.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\mu' on input line 473.
+(hyperref)                removing `\mu' on input line 471.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 473.
+(hyperref)                removing `math shift' on input line 471.
 
 [4
 pdfTeX warning (ext4): destination with the same identifier (name{table.1}) has
  been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.544 
+l.542 
       ]
 <figures/syy.png, id=169, 465.99094pt x 543.53062pt>
 File: figures/syy.png Graphic file (type png)
 <use figures/syy.png>
-Package pdftex.def Info: figures/syy.png  used on input line 555.
+Package pdftex.def Info: figures/syy.png  used on input line 553.
 (pdftex.def)             Requested size: 206.28247pt x 240.60558pt.
  [5
 pdfTeX warning (ext4): destination with the same identifier (name{figure.2}) ha
 s been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.644 
+l.642 
       
 pdfTeX warning (ext4): destination with the same identifier (name{table.2}) has
  been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.644 
+l.642 
        <./figures/syy.png>] [6]
 <figures/LHeC_tautau.jpg, id=208, 899.36pt x 1273.75874pt>
 File: figures/LHeC_tautau.jpg Graphic file (type jpg)
 <use figures/LHeC_tautau.jpg>
-Package pdftex.def Info: figures/LHeC_tautau.jpg  used on input line 768.
+Package pdftex.def Info: figures/LHeC_tautau.jpg  used on input line 767.
 (pdftex.def)             Requested size: 202.15909pt x 286.31125pt.
 <figures/LHmuC_tautau.jpg, id=209, 913.4125pt x 1290.8225pt>
 File: figures/LHmuC_tautau.jpg Graphic file (type jpg)
 <use figures/LHmuC_tautau.jpg>
-Package pdftex.def Info: figures/LHmuC_tautau.jpg  used on input line 775.
+Package pdftex.def Info: figures/LHmuC_tautau.jpg  used on input line 774.
 (pdftex.def)             Requested size: 202.15909pt x 285.6757pt.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 807.
+(hyperref)                removing `math shift' on input line 811.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 807.
+(hyperref)                removing `math shift' on input line 811.
 
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 810.
+(Font)              <12> on input line 814.
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 810.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\gamma' on input line 810.
+(hyperref)                removing `math shift' on input line 814.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\gamma' on input line 810.
+(hyperref)                removing `\gamma' on input line 814.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\to' on input line 810.
+(hyperref)                removing `\gamma' on input line 814.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 810.
+(hyperref)                removing `\to' on input line 814.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 810.
+(hyperref)                removing `superscript' on input line 814.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 810.
+(hyperref)                removing `superscript' on input line 814.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 814.
 
 Excluding 'comment' comment. [7
 pdfTeX warning (ext4): destination with the same identifier (name{figure.3}) ha
 s been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.855 T
-       he integrated elastic cross sections in <./figures/LHeC_tautau.jpg> <./f
-igures/LHmuC_tautau.jpg>] [8]
-<figures/aQGC_LHeC.png, id=244, 537.29303pt x 501.15804pt>
+l.858 
+       <./figures/LHeC_tautau.jpg> <./figures/LHmuC_tautau.jpg>] [8]
+<figures/aQGC_LHeC.png, id=243, 537.29303pt x 501.15804pt>
 File: figures/aQGC_LHeC.png Graphic file (type png)
 <use figures/aQGC_LHeC.png>
-Package pdftex.def Info: figures/aQGC_LHeC.png  used on input line 984.
+Package pdftex.def Info: figures/aQGC_LHeC.png  used on input line 991.
 (pdftex.def)             Requested size: 202.15909pt x 188.56085pt.
-<figures/aQGC_LHmuC.png, id=245, 532.99126pt x 496.85625pt>
+<figures/aQGC_LHmuC.png, id=244, 532.99126pt x 496.85625pt>
 File: figures/aQGC_LHmuC.png Graphic file (type png)
 <use figures/aQGC_LHmuC.png>
-Package pdftex.def Info: figures/aQGC_LHmuC.png  used on input line 991.
+Package pdftex.def Info: figures/aQGC_LHmuC.png  used on input line 998.
 (pdftex.def)             Requested size: 202.15909pt x 188.451pt.
- [9
+
+Excluding 'comment' comment. [9
 pdfTeX warning (ext4): destination with the same identifier (name{figure.4}) ha
 s been already used, duplicate ignored
 <argument> ...shipout:D \box_use:N \l_shipout_box 
                                                   \__shipout_drop_firstpage_...
-l.1069 
+l.1087 
         <./figures/aQGC_LHeC.png> <./figures/aQGC_LHmuC.png>]
 (./TwoPhoton_Physics_LHeC_LHmuC_Citations_Verified.bbl
 LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 1
@@ -792,10 +792,10 @@ fb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmsy10.pfb><c:/texlive/202
 type1/public/lm/lmsy7.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lms
 y8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt10.pfb>
 Output written on TwoPhoton_Physics_LHeC_LHmuC_Citations_Verified.pdf (13 pages
-, 2010087 bytes).
+, 2009666 bytes).
 PDF statistics:
- 536 PDF objects out of 1000 (max. 8388607)
- 456 compressed objects within 5 object streams
+ 534 PDF objects out of 1000 (max. 8388607)
+ 454 compressed objects within 5 object streams
  85 named destinations out of 1000 (max. 500000)
  49836 words of extra memory for PDF output out of 51595 (max. 10000000)
 

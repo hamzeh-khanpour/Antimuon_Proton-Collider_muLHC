@@ -57,10 +57,13 @@ A.~Goroglu and S.~Sultansoy, {\enquotehep{{LHmuC Concept: Energy-Frontier
   Antimuon-Proton Collisions at CERN}}}, (2026).
   \href{https://arxiv.org/abs/2611.01117}{arXiv:2611.01117 [hep-ex]}
 
-\bibitem{Abramowicz:1997ms}
-H.~Abramowicz and A.~Levy, {\enquotehep{The ALLM parameterization of
-  {$\sigma_{\rm tot}(\gamma^*p)$}: An Update}}, (1997).
-  \href{https://arxiv.org/abs/hep-ph/9712415}{arXiv:hep-ph/9712415 [hep-ph]}
+\bibitem{HarlandLangSF2019}
+L.~A. Harland-Lang, {\enquotehep{The Proton in High Definition: Revisiting
+  Photon-Initiated Production in High Energy Collisions}},
+  \href{https://doi.org/10.1007/JHEP03(2020)128}{{\em JHEP} \textbf{03}, 128
+  (2020)}.
+  \href{https://doi.org/10.1007/JHEP03(2020)128}{doi:\nolinkurl{10.1007/JHEP03(2020)128}}
+  \href{https://arxiv.org/abs/1910.10178}{arXiv:1910.10178 [hep-ph]}
 
 \bibitem{Manohar2017}
 A.~V. Manohar, P.~Nason, G.~P. Salam and G.~Zanderighi, {\enquotehep{The Photon
@@ -69,13 +72,10 @@ A.~V. Manohar, P.~Nason, G.~P. Salam and G.~Zanderighi, {\enquotehep{The Photon
   \href{https://doi.org/10.1007/JHEP12(2017)046}{doi:\nolinkurl{10.1007/JHEP12(2017)046}}
   \href{https://arxiv.org/abs/1708.01256}{arXiv:1708.01256 [hep-ph]}
 
-\bibitem{HarlandLangSF2019}
-L.~A. Harland-Lang, {\enquotehep{The Proton in High Definition: Revisiting
-  Photon-Initiated Production in High Energy Collisions}},
-  \href{https://doi.org/10.1007/JHEP03(2020)128}{{\em JHEP} \textbf{03}, 128
-  (2020)}.
-  \href{https://doi.org/10.1007/JHEP03(2020)128}{doi:\nolinkurl{10.1007/JHEP03(2020)128}}
-  \href{https://arxiv.org/abs/1910.10178}{arXiv:1910.10178 [hep-ph]}
+\bibitem{Abramowicz:1997ms}
+H.~Abramowicz and A.~Levy, {\enquotehep{The ALLM parameterization of
+  {$\sigma_{\rm tot}(\gamma^*p)$}: An Update}}, (1997).
+  \href{https://arxiv.org/abs/hep-ph/9712415}{arXiv:hep-ph/9712415 [hep-ph]}
 
 \bibitem{Andre:2025iar}
 K.~D.~J. Andr{\'e}, L.~Forthomme, B.~Holzer and K.~Piotrzkowski,

@@ -25,9 +25,12 @@ J.~L. Abelleira~Fernandez et~al., {\enquotehep{A Large Hadron Electron Collider
   \href{https://doi.org/10.1088/0954-3899/39/7/075001}{doi:\nolinkurl{10.1088/0954-3899/39/7/075001}}
   \href{https://arxiv.org/abs/1206.2913}{arXiv:1206.2913 [physics.acc-ph]}
 
-\bibitem{LHeC2025}
-F.~Ahmadova et~al., {\enquotehep{The Large Hadron Electron Collider as a Bridge
-  Project for {CERN}}}, (2025).
+\bibitem{Ahmadova:2025vzd}
+F.~Ahmadova et~al., {\enquotehep{{The large hadron electron collider as a
+  bridge project for CERN}}},
+  \href{https://doi.org/10.1088/1361-6471/aebca1}{{\em J. Phys. G} \textbf{53},
+  110501 (2026)}.
+  \href{https://doi.org/10.1088/1361-6471/aebca1}{doi:\nolinkurl{10.1088/1361-6471/aebca1}}
   \href{https://arxiv.org/abs/2503.17727}{arXiv:2503.17727 [hep-ex]}
 
 \bibitem{ForthommeDIS2024}
@@ -48,6 +51,11 @@ L.~Forthomme, H.~Khanpour, K.~Piotrzkowski and Y.~Yamazaki, {\enquotehep{High
 K.~Piotrzkowski, {\enquotehep{{LH$\mu$C}: A High Energy, High Luminosity
   Muon--Hadron Collider at {CERN}}}, (2026).
   \href{https://arxiv.org/abs/2610.35154}{arXiv:2610.35154 [hep-ex]}
+
+\bibitem{Goroglu:2026eie}
+A.~Goroglu and S.~Sultansoy, {\enquotehep{{LHmuC Concept: Energy-Frontier
+  Antimuon-Proton Collisions at CERN}}}, (2026).
+  \href{https://arxiv.org/abs/2611.01117}{arXiv:2611.01117 [hep-ex]}
 
 \bibitem{Manohar2016}
 A.~Manohar, P.~Nason, G.~P. Salam and G.~Zanderighi, {\enquotehep{How Bright Is

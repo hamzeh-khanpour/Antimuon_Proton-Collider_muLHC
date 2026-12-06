@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.11.27)  1 NOV 2026 22:48
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.11.27)  6 DEC 2026 12:55
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -612,15 +612,15 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 texmf-dist/fonts/enc/dvips/lm/lm-ec.enc}{d:/texlive/2025/texmf-dist/fonts/enc/d
 vips/lm/lm-mathit.enc}{d:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.
 enc}{d:/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc}]
-<figures/ggtautau.png, id=102, 491.58656pt x 338.76563pt>
+<figures/ggtautau.png, id=106, 491.58656pt x 338.76563pt>
 File: figures/ggtautau.png Graphic file (type png)
 <use figures/ggtautau.png>
-Package pdftex.def Info: figures/ggtautau.png  used on input line 161.
+Package pdftex.def Info: figures/ggtautau.png  used on input line 160.
 (pdftex.def)             Requested size: 165.02345pt x 113.72108pt.
-<figures/ggWW.png, id=104, 521.69907pt x 345.54094pt>
+<figures/ggWW.png, id=108, 521.69907pt x 345.54094pt>
 File: figures/ggWW.png Graphic file (type png)
 <use figures/ggWW.png>
-Package pdftex.def Info: figures/ggWW.png  used on input line 168.
+Package pdftex.def Info: figures/ggWW.png  used on input line 167.
 (pdftex.def)             Requested size: 165.02345pt x 109.2994pt.
 
 
@@ -629,93 +629,93 @@ utau.png> <./figures/ggWW.png>]
 
 [3]
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <14.4> on input line 362.
+(Font)              <14.4> on input line 361.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 362.
+(hyperref)                removing `math shift' on input line 361.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\mu' on input line 362.
+(hyperref)                removing `\mu' on input line 361.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 362.
+(hyperref)                removing `math shift' on input line 361.
 
-<figures/syy.png, id=149, 465.99094pt x 543.53062pt>
+<figures/syy.png, id=153, 465.99094pt x 543.53062pt>
 File: figures/syy.png Graphic file (type png)
 <use figures/syy.png>
-Package pdftex.def Info: figures/syy.png  used on input line 442.
+Package pdftex.def Info: figures/syy.png  used on input line 443.
 (pdftex.def)             Requested size: 206.28247pt x 240.60558pt.
 
 
 [4]
 
 [5 <./figures/syy.png>]
-<figures/LHeC_tautau.jpg, id=177, 899.36pt x 1273.75874pt>
+<figures/LHeC_tautau.jpg, id=181, 899.36pt x 1273.75874pt>
 File: figures/LHeC_tautau.jpg Graphic file (type jpg)
 <use figures/LHeC_tautau.jpg>
-Package pdftex.def Info: figures/LHeC_tautau.jpg  used on input line 656.
+Package pdftex.def Info: figures/LHeC_tautau.jpg  used on input line 659.
 (pdftex.def)             Requested size: 202.15909pt x 286.31125pt.
-<figures/LHmuC_tautau.jpg, id=178, 913.4125pt x 1290.8225pt>
+<figures/LHmuC_tautau.jpg, id=182, 913.4125pt x 1290.8225pt>
 File: figures/LHmuC_tautau.jpg Graphic file (type jpg)
 <use figures/LHmuC_tautau.jpg>
-Package pdftex.def Info: figures/LHmuC_tautau.jpg  used on input line 663.
+Package pdftex.def Info: figures/LHmuC_tautau.jpg  used on input line 666.
 (pdftex.def)             Requested size: 202.15909pt x 285.6757pt.
 
 
 [6]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 694.
+(hyperref)                removing `math shift' on input line 697.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 694.
+(hyperref)                removing `math shift' on input line 697.
 
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 697.
+(Font)              <12> on input line 700.
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 697.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\gamma' on input line 697.
+(hyperref)                removing `math shift' on input line 700.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\gamma' on input line 697.
+(hyperref)                removing `\gamma' on input line 700.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\to' on input line 697.
+(hyperref)                removing `\gamma' on input line 700.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 697.
+(hyperref)                removing `\to' on input line 700.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 697.
+(hyperref)                removing `superscript' on input line 700.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 697.
+(hyperref)                removing `superscript' on input line 700.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 700.
 
 
 
 [7 <./figures/LHeC_tautau.jpg> <./figures/LHmuC_tautau.jpg>]
-<figures/aQGC_LHeC.png, id=203, 537.29303pt x 501.15804pt>
+<figures/aQGC_LHeC.png, id=207, 537.29303pt x 501.15804pt>
 File: figures/aQGC_LHeC.png Graphic file (type png)
 <use figures/aQGC_LHeC.png>
-Package pdftex.def Info: figures/aQGC_LHeC.png  used on input line 839.
+Package pdftex.def Info: figures/aQGC_LHeC.png  used on input line 843.
 (pdftex.def)             Requested size: 202.15909pt x 188.56085pt.
-<figures/aQGC_LHmuC.png, id=204, 532.99126pt x 496.85625pt>
+<figures/aQGC_LHmuC.png, id=208, 532.99126pt x 496.85625pt>
 File: figures/aQGC_LHmuC.png Graphic file (type png)
 <use figures/aQGC_LHmuC.png>
-Package pdftex.def Info: figures/aQGC_LHmuC.png  used on input line 846.
+Package pdftex.def Info: figures/aQGC_LHmuC.png  used on input line 850.
 (pdftex.def)             Requested size: 202.15909pt x 188.451pt.
 
 
@@ -747,11 +747,11 @@ anged.
 (rerunfilecheck)             Checksum: 533978C711FD1D3CF962C04AB3AA8BC0;4195.
  ) 
 Here is how much of TeX's memory you used:
- 13943 strings out of 473190
- 215373 string characters out of 5719978
- 661044 words of memory out of 5000000
- 36660 multiletter control sequences out of 15000+600000
- 662083 words of font info for 241 fonts, out of 8000000 for 9000
+ 13951 strings out of 473190
+ 215492 string characters out of 5719978
+ 661098 words of memory out of 5000000
+ 36661 multiletter control sequences out of 15000+600000
+ 662379 words of font info for 244 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  75i,15n,79p,1025b,609s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <d:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbsy10.pfb><d:/texlive/202
@@ -771,10 +771,10 @@ fb><d:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy10.pfb><d:/texlive/202
 5/texmf-dist/fonts/type1/public/lm/lmsy6.pfb><d:/texlive/2025/texmf-dist/fonts/
 type1/public/lm/lmsy7.pfb><d:/texlive/2025/texmf-dist/fonts/type1/public/lm/lms
 y8.pfb><d:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtt10.pfb>
-Output written on TwoPhoton_Physics_LHeC_LHmuC.pdf (11 pages, 2000670 bytes).
+Output written on TwoPhoton_Physics_LHeC_LHmuC.pdf (11 pages, 2000588 bytes).
 PDF statistics:
- 390 PDF objects out of 1000 (max. 8388607)
- 313 compressed objects within 4 object streams
- 62 named destinations out of 1000 (max. 500000)
+ 396 PDF objects out of 1000 (max. 8388607)
+ 319 compressed objects within 4 object streams
+ 63 named destinations out of 1000 (max. 500000)
  51884 words of extra memory for PDF output out of 61914 (max. 10000000)
 
